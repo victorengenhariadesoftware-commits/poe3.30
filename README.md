@@ -23,7 +23,7 @@ Escolhi Lacerate em vez de Eviscerate porque você não precisará bloquear um a
 
 ## **2. Ficha técnica**
 
-![Duelist, Ascendancy Art - Path of Exile Art Gallery](https://images.openai.com/static-rsc-4/XBbnnPetm6XNLs_NIr5wIj9L98C-jHkPAm8iJL-IDL3naVSVy0Uksp-0P3AHCJ5fME7DJhkkFk71yFDKpXi8vwaH6Wkk_evd8BSettZ0tToLWi92keS55YIujdakzFgiOADSByOYFMxeDwttEhxFLj76fYVc0DyfjWUb5tw3gTo?purpose=inline)
+<img src="https://camo.githubusercontent.com/dfac67d5bbd998e8a558e7de5d1478f76b6d8fb136501f9d5588708e7c790e43/68747470733a2f2f696d616765732e6f70656e61692e636f6d2f7374617469632d7273632d342f5842626e6e5065746d36584e4c735f4e49723577496a394c3938432d6a486b50416d38694a4c2d49444c336e615653567930556b73702d3050334148434a35664d4537444a686b6b466b37317946444b705869387677614836576b6b5f6576643842536574745a3074546f4c576939326b655335355949756a64616b7a4667694f41445342794f59464d786544777474456878464c6a373666595663304479666a5755623574773367546f3f707572706f73653d696e6c696e65" width="400" alt="Descrição da imagem">
 
 # **The Crimson Fortress**
 
@@ -177,15 +177,15 @@ Spell Suppression será uma camada adicional de otimização. Não sacrificaremo
 
 ### Normal Labyrinth: Gratuitous Violence - Explosão de inimigos sangrando para melhorar o clear
 
-<img src="https://camo.githubusercontent.com/543aeb64bb1dc9fc7bc87f5dde0499eedc6ebbee525cf27a39ce1c05282875ef/68747470733a2f2f696d616765732e6f70656e61692e636f6d2f7374617469632d7273632d342f67767236505042516d35307879524754735149434c577774446a4e534e31556b4c4a3374652d53597352365153696949526858474d2d636632674551436c46394d467564665245415f53416d3968505a327a364a6865757658425455626a6f746a476374456f415f6e2d7a514663705f626657513933696f315168646e4a6e596b656c4e5f6c53683741714b6d45692d79483252687235455374564e415a636a59714169736c474c4e47773f707572706f73653d696e6c696e65" width="300" alt="Descrição da imagem">
+<img src="https://camo.githubusercontent.com/543aeb64bb1dc9fc7bc87f5dde0499eedc6ebbee525cf27a39ce1c05282875ef/68747470733a2f2f696d616765732e6f70656e61692e636f6d2f7374617469632d7273632d342f67767236505042516d35307879524754735149434c577774446a4e534e31556b4c4a3374652d53597352365153696949526858474d2d636632674551436c46394d467564665245415f53416d3968505a327a364a6865757658425455626a6f746a476374456f415f6e2d7a514663705f626657513933696f315168646e4a6e596b656c4e5f6c53683741714b6d45692d79483252687235455374564e415a636a59714169736c474c4e47773f707572706f73653d696e6c696e65" width="400" alt="Descrição da imagem">
 
 ### Cruel Labyrinth: Jagged Technique - Aplicação garantida de Aggravated Bleeding
 
-![Gladiator | PoE Wiki](https://images.openai.com/static-rsc-4/Qs7dkTzLZm4fUUal4R7f4bmjhzC1IMzoQDBeVrY858OX5beT1-JdJ-hLX9KlS5DYHAu3qwHaVuxjOBvroUpIAoBCeAINjhwo9UoAu5VPz0DGp9Ols4BrKnmGqR-vDd7alpmAdR-F9qxXKJi9CIgu2QrjI5nWIalr2Yz4l5WLq9M?purpose=inline)
+<img src="https://images.openai.com/static-rsc-4/Qs7dkTzLZm4fUUal4R7f4bmjhzC1IMzoQDBeVrY858OX5beT1-JdJ-hLX9KlS5DYHAu3qwHaVuxjOBvroUpIAoBCeAINjhwo9UoAu5VPz0DGp9Ols4BrKnmGqR-vDd7alpmAdR-F9qxXKJi9CIgu2QrjI5nWIalr2Yz4l5WLq9M?purpose=inline" width="400" alt="Descrição da imagem">
 
 ### Merciless Labyrinth - Determined Survivor - 50% de bloqueio base proveniente do escudo
 
-<img src="" width="300" alt="Descrição da imagem">
+<img src="https://images.openai.com/static-rsc-4/DYMgxcURFwdm004wuJE9v42RVgEkRGg3XdBUHLYwIbcYacVqoRWa9WZ0ZAOcfnGb23SlUdsccuytlgbXoH271XCBPh6qNNpzPBbRuzR8OIGHubc5THWahgVb-BrPxRGHk1hoxsIgfFWyicvh0k-KzTBeT3TQAnAyshR3v2wF29E?purpose=inline" width="400" alt="Descrição da imagem">
 
 ### Eternal Labyrinth - More Than Skill - Lucky Block para ataques e magias após bloquear recentemente. Essa ordem favorece a velocidade da campanha e a transição para mapas.
 
