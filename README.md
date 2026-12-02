@@ -600,41 +600,38 @@ Meta de Bleed DPS sustentável
 
 # **2–3M**
 
-Contra Pinnacle Bosses
-
-Meta de Effective Hit Pool
+- Contra Pinnacle Bosses
+- Meta de Effective Hit Pool
 
 # **200k+**
 
-Com Lucky Block ativo
-
-Maximum Life
+- Com Lucky Block ativo
+- Maximum Life
 
 # **5.500+**
 
-Armour sem flasks
+- Armour sem flasks
 
 # **25k+**
 
-Metas de Maximum Hit sem Molten Shell
-
-Physical
+- Metas de Maximum Hit sem Molten Shell
+- Physical
 
 **20k**
 
-Fire
+- Fire
 
 **50k**
 
-Cold
+- Cold
 
 **50k**
 
-Lightning
+- Lightning
 
 **50k**
 
-Chaos
+- Chaos
 
 **30k**
 
@@ -723,133 +720,55 @@ Não baseei a build em nenhuma recompensa exclusiva dos Covens of Umbra, para ev
 
 0/15
 
-Resistências elementais no limite
-
-Prioridade: Essencial
-
-100% de chance de Bleeding
-
-Prioridade: Essencial
-
-Machado físico de 250–300 pDPS
-
-Prioridade: Muito alta
-
-Lacerate of Haemorrhage
-
-Prioridade: Muito alta
-
-Completar os quatro Labyrinths
-
-Prioridade: Muito alta
-
-Completar Attack e Spell Block
-
-Prioridade: Muito alta
-
-Armadura 6-link
-
-Prioridade: Alta
-
-75% de Chaos Resistance
-
-Prioridade: Muito alta
-
-5.000+ de Maximum Life
-
-Prioridade: Muito alta
-
-Escudo com recuperação ao bloquear
-
-Prioridade: Muito alta
-
-Machado de 400–500 pDPS
-
-Prioridade: Alta
-
-Aumento de Maximum Resistances
-
-Prioridade: Alta
-
-Imunidade a Corrupted Blood
-
-Prioridade: Alta
-
-Implicits Eldritch
-
-Prioridade: Média
-
-Jewels otimizadas
-
-Prioridade: Média
-
-Reiniciar checklist
+- [ ] Resistências elementais no limite
+- [ ] Prioridade: Essencial
+- [ ] 100% de chance de Bleeding
+- [ ] Prioridade: Essencial
+- [ ] Machado físico de 250–300 pDPS
+- [ ] Prioridade: Muito alta
+- [ ] Lacerate of Haemorrhage
+- [ ] Prioridade: Muito alta
+- [ ] Completar os quatro Labyrinths
+- [ ] Prioridade: Muito alta
+- [ ] Completar Attack e Spell Block
+- [ ] Prioridade: Muito alta
+- [ ] Armadura 6-link
+- [ ] Prioridade: Alta
+- [ ] 75% de Chaos Resistance
+- [ ] Prioridade: Muito alta
+- [ ] 5.000+ de Maximum Life
+- [ ] Prioridade: Muito alta
+- [ ] Escudo com recuperação ao bloquear
+- [ ] Prioridade: Muito alta
+- [ ] Machado de 400–500 pDPS
+- [ ] Prioridade: Alta
+- [ ] Aumento de Maximum Resistances
+- [ ] Prioridade: Alta
+- [ ] Imunidade a Corrupted Blood
+- [ ] Prioridade: Alta
+- [ ] Implicits Eldritch
+- [ ] Prioridade: Média
+- [ ] Jewels otimizadas
+- [ ] Prioridade: Média
+- [ ] Reiniciar checklist
 
 ## **16. Como pilotar a build**
 
 ### **Mapping**
 
-**1**
-
-**Leap Slam**
-
-Aproxime-se dos grupos de inimigos.
-
-**2**
-
-**Lacerate**
-
-Aplique Bleeding.
-
-**3**
-
-**Gratuitous Violence**
-
-As explosões ajudam a eliminar o restante do grupo.
-
-**4**
-
-**Leap Slam**
-
-Avance para o próximo grupo.
+1. **Leap Slam** - Aproxime-se dos grupos de inimigos.
+2. **Lacerate** - Aplique Bleeding.
+3. **Gratuitous Violence** - As explosões ajudam a eliminar o restante do grupo.
+4. **Leap Slam** - Avance para o próximo grupo.
 
 ### **Bossing**
 
-**1**
-
-**Enduring Cry**
-
-Gere ou renove Endurance Charges.
-
-**2**
-
-**Vulnerability**
-
-Aplique a maldição.
-
-**3**
-
-**Lacerate of Haemorrhage**
-
-Aplique um sangramento forte e gere Fortification.
-
-**4**
-
-**War Banner**
-
-Utilize durante uma janela favorável, se disponível.
-
-**5**
-
-**Reposicionamento**
-
-Evite as habilidades perigosas enquanto o Bleeding causa dano.
-
-**6**
-
-**Renovação**
-
-Reaplique o sangramento antes que expire.
+1. **Enduring Cry** - Gere ou renove Endurance Charges.
+2. **Vulnerability** - Aplique a maldição.
+3. **Lacerate of Haemorrhage** - Aplique um sangramento forte e gere Fortification.
+4. **War Banner** - Utilize durante uma janela favorável, se disponível.
+5. **Reposicionamento** - Evite as habilidades perigosas enquanto o Bleeding causa dano.
+6. **Renovação** - Reaplique o sangramento antes que expire.
 
 Não é necessário permanecer atacando o boss durante toda a duração do sangramento. Aproveite essa característica para jogar de maneira mais segura.
 
@@ -872,94 +791,49 @@ Evite principalmente combinações de redução defensiva com aumento do dano do
 
 ## **17. Potencial de conteúdo**
 
-Campanha
-
-10/10
-
-White Maps
-
-10/10
-
-Yellow Maps
-
-10/10
-
-Red Maps T16
-
-9/10
-
-Pinnacle Bosses
-
-8/10
-
-T17 / Nightmare Maps
-
-6.5/10
-
-Uber Bosses
-
-5.5/10
-
-Essence Farming
-
-9.5/10
-
-Harvest Farming
-
-9/10
-
-Expedition Farming
-
-9/10
-
-Simulacrum
-
-7.5/10
-
-Delve
-
-8/10
+- Campanha: 10/10
+- White Maps: 10/10
+- Yellow Maps: 10/10
+- Red Maps T16: 9/10
+- Pinnacle Bosses: 8/10
+- T17 / Nightmare Maps: 6.5/10
+- Uber Bosses: 5.5/10
+- Essence Farming: 9.5/10
+- Harvest Farming: 9/10
+- Expedition Farming: 9/10
+- Simulacrum: 7.5/10
+- Delve: 8/10
 
 Avaliação qualitativa da adequação da build a cada conteúdo, considerando progressão SSF.
 
 ## **18. Auditoria final**
 
-Ao pesquisar mais detalhadamente os PoBs disponíveis, identifiquei uma ressalva importante: o guia do PoE Vault está atualizado para a 3.30, mas o código de importação publicado nele ainda é identificado como versão 3.27 e nível 90.&#x20;
-
-[image](https://www.google.com/s2/favicons?domain=https://pobb.in\&sz=32)
+Ao pesquisar mais detalhadamente os PoBs disponíveis, identifiquei uma ressalva importante: o guia do PoE Vault está atualizado para a 3.30, mas o código de importação publicado nele ainda é identificado como versão 3.27 e nível 90.
 
 Paste of Exile - pobb.in
 
-
-
 Encontrei outras duas referências especificamente direcionadas à versão 3.30.
-
-[【POE】衛士的春天 流血破空斬全通！Gladiator Bleed Lacerate | 站樁面坦 T17 | 附上替補裝備 | 流亡黯道 遊戲攻略 | Path of Exile - on9games 享受遊戲](https://images.openai.com/static-rsc-4/YGxmK7oBJ2LRQAStFi5KgfGuW0sBUMuv504uGOoiV5A_7Bbrw55yPS6GnGOYcwEeGYgQ8qTjjgrFCMAeJPNKeuynzixXCMfzlJODUuEU3O1-jiE2MMxcgjs7gv3-NfPR9sSAiqAXdMVbaJA1kvoa_7-VDv4ynNrVTwQ8H13pe8M?purpose=inline)
 
 **Altek2k — Max Block Bleed Gladiator**
 
 Patch 3.30
 
-[Guia e árvore de passivas](https://pobarchives.com/build/cqL7xcYB?utm_source=chatgpt.com)
+![Link](https://pobarchives.com/build/cqL7xcYB?utm_source=chatgpt.com)
 
-[PoB — Day 5](https://pobb.in/XwOd6TsTVjVI?utm_source=chatgpt.com)
+<img src="https://pobb.in/XwOd6TsTVjVI?utm_source=chatgpt.com" width="600" alt="Descrição da imagem">
 
-[LACERATE BLEED GLADIATOR | My Leaguestart for Mirage League | PoE 3.28 ‧ PoE Build](https://images.openai.com/static-rsc-4/EXDyTJD68YYxbsksif95YpyOt6NLiI1MoTaZgKImtcTHnKsZfowhjX8k1FtXYkKzYHskpvpJWmZIA5_7ujyxdfoN3L3OiplYx_tzPuLtsRZEIkgOSHxSc7y82Lcz3AkcOOss6KYKPddm4__v2l8mW-aknK7_NQonbEolBA5K5AY?purpose=inline)
+<img src="https://images.openai.com/static-rsc-4/EXDyTJD68YYxbsksif95YpyOt6NLiI1MoTaZgKImtcTHnKsZfowhjX8k1FtXYkKzYHskpvpJWmZIA5_7ujyxdfoN3L3OiplYx_tzPuLtsRZEIkgOSHxSc7y82Lcz3AkcOOss6KYKPddm4__v2l8mW-aknK7_NQonbEolBA5K5AY?purpose=inline" width="600" alt="Descrição da imagem">
 
 **Inner Blaze — Bleed Lacerate Gladiator**
 
 Atualizado em 23/11/2026
 
-[Guia completo no Mobalytics](https://mobalytics.gg/poe/profile/innerblaze/builds/3-30-bleed-lacerate-gladiator-updated-for-leveling-and-early-mapping?utm_source=chatgpt.com)
+<img src="https://mobalytics.gg/poe/profile/innerblaze/builds/3-30-bleed-lacerate-gladiator-updated-for-leveling-and-early-mapping?utm_source=chatgpt.com" width="600" alt="Descrição da imagem">
 
-Inclui variantes para os dez atos, nível 81 e nível 94.
+Inclui variantes para os dez atos, nível 81 e nível 94. Essas referências possuem equipamentos que podem ser difíceis de obter no SSF. Utilize suas árvores como referência, substituindo os itens únicos pelos raros que descrevi anteriormente. O link do PoB de Altek2k foi publicado pelo autor, mas não consegui abrir diretamente seu conteúdo para validar todas as configurações.
 
-Essas referências possuem equipamentos que podem ser difíceis de obter no SSF. Utilize suas árvores como referência, substituindo os itens únicos pelos raros que descrevi anteriormente. O link do PoB de Altek2k foi publicado pelo autor, mas não consegui abrir diretamente seu conteúdo para validar todas as configurações.&#x20;
 
-[image](https://www.google.com/s2/favicons?domain=https://pobarchives.com\&sz=32)
-
-Day 5 Update ‧ PoE Build+1
-
+**Day 5 Update ‧ PoE Build+1**
 
 
 | Critério                                    | Situação                     |
@@ -983,60 +857,22 @@ Na montagem final, ajuste Molten Shell para nível 7 caso utilize CWDT de nível
 
 Nota ponderada priorizando sobrevivência, independência de trade e progressão como League Starter.
 
-Sobrevivência
-
-9.5/10
-
-Eficiência SSF
-
-9.5/10
-
-League Starter
-
-9.5/10
-
-Custo de crafting
-
-9/10
-
-Recuperação
-
-9/10
-
-Clear Speed
-
-8/10
-
-Dano contra bosses
-
-7.5/10
-
-Mobilidade
-
-8/10
-
-Facilidade de pilotagem
-
-8.5/10
-
-Potencial de escalonamento
-
-8/10
-
-Versatilidade
-
-9/10
+- Sobrevivência: 9.5/10
+- Eficiência SSF: 9.5/10
+- League Starter: 9.5/10
+- Custo de crafting: 9/10
+- Recuperação: 9/10
+- Clear Speed: 8/10
+- Dano contra bosses: 7.5/10
+- Mobilidade: 8/10
+- Facilidade de pilotagem: 8.5/10
+- Potencial de escalonamento: 8/10
+- Versatilidade: 9/10
 
 ## **20. Conclusão**
 
-Para o seu perfil, escolheria o **Bleed Lacerate Gladiator com machado e escudo**.
-
-O diferencial é conseguir desenvolver o personagem quase inteiramente através de equipamentos raros, sem depender de uma combinação de itens únicos difíceis de encontrar. Isso é particularmente importante no SSF.
-
-Minha ordem de otimização seria:
+Para o seu perfil, escolheria o **Bleed Lacerate Gladiator com machado e escudo**. O diferencial é conseguir desenvolver o personagem quase inteiramente através de equipamentos raros, sem depender de uma combinação de itens únicos difíceis de encontrar. Isso é particularmente importante no SSF. Minha ordem de otimização seria:
 
 **Sobrevivência básica → Block → Bleeding → Recuperação ao bloquear → Maximum Hit → DPS.**
 
-O principal gargalo será o dano físico da arma, enquanto a maior ameaça defensiva será o Damage Over Time.
-
-Para chegar à versão final, utilize inicialmente a árvore de progressão do Mobalytics, que possui etapas para toda a campanha, e adapte os equipamentos conforme este planejamento. A validação definitiva deverá ser realizada no PoB, especialmente para garantir que o personagem alcance suas metas defensivas sem comprometer excessivamente o dano.
+O principal gargalo será o dano físico da arma, enquanto a maior ameaça defensiva será o Damage Over Time. Para chegar à versão final, utilize inicialmente a árvore de progressão do Mobalytics, que possui etapas para toda a campanha, e adapte os equipamentos conforme este planejamento. A validação definitiva deverá ser realizada no PoB, especialmente para garantir que o personagem alcance suas metas defensivas sem comprometer excessivamente o dano.
